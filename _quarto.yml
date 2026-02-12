@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "25 Visualizations That Changed Public Health"
+  navbar:
+    background: "#1a1a2e"
+    foreground: "#e0e0e0"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: era1-foundations.qmd
+        text: "1. Foundations (1843–1900)"
+      - href: era2-chronic-disease.qmd
+        text: "2. Chronic Disease (1948–1964)"
+      - href: era3-global-campaigns.qmd
+        text: "3. Global Campaigns (1958–2000s)"
+      - href: era4-data-revolution.qmd
+        text: "4. Data Revolution (2006–2019)"
+      - href: era5-covid-modern.qmd
+        text: "5. COVID & Modern Era (2020+)"
+      - href: india-public-health.qmd
+        text: "🇮🇳 India Focus"
+      - href: about.qmd
+        text: About
+  page-footer:
+    center: "Public Health Data Visualization — Teaching Resource for Medical Students"
+    background: "#1a1a2e"
+
+format:
+  html:
+    theme:
+      light: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    code-fold: true
+    code-summary: "Show R Code"
+    code-tools: true
+    smooth-scroll: true
+    link-external-newwindow: true
+
+execute:
+  warning: false
+  message: false
+  echo: true
